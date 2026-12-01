@@ -18,5 +18,6 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Lights\gobos.csv" LogicalName="Altio.gobos.csv" />
+    <Content Include="images\AltioIcon.png" Link="images\icon.png" CopyToOutputDirectory="Always" />
   </ItemGroup>
 </Project>
