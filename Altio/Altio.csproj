@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Dalamud.NET.Sdk/15.0.0">
   <PropertyGroup>
-    <Version>0.1.0.0</Version>
+    <Version>0.1.0.1</Version>
     <Author>Lunarris</Author>
     <Name>Altio</Name>
     <Punchline>Dialogue and a light editor for GPose compatible with Brio.</Punchline>
@@ -20,4 +20,7 @@
     <EmbeddedResource Include="Lights\gobos.csv" LogicalName="Altio.gobos.csv" />
     <Content Include="images\AltioIcon.png" Link="images\icon.png" CopyToOutputDirectory="Always" />
   </ItemGroup>
+
+  <Import Project="..\..\LunarTheme\LunarTheme.props" />
+
 </Project>

@@ -103,7 +103,7 @@ public sealed class Plugin : IDalamudPlugin
 
     private void DrawUi()
     {
-        Theme.Update(Configuration);
+        Theme.Update(Configuration.UseTheme, Configuration.ThemeScheme);
         WindowSystem.Draw();
     }
 }

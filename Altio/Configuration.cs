@@ -5,13 +5,6 @@ using Dalamud.Configuration;
 
 namespace Altio;
 
-public enum ThemeScheme
-{
-    Midnight,
-    Slate,
-    Ember,
-}
-
 [Serializable]
 public class Configuration : IPluginConfiguration
 {
