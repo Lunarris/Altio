@@ -33,12 +33,12 @@ public sealed partial class MainWindow : ThemedWindow
         {
             if (tabs.Success)
             {
-                using (var tab = ImRaii.TabItem("Dialogue"))
-                    if (tab.Success)
-                        DrawDialogueTab();
                 using (var tab = ImRaii.TabItem("Lights"))
                     if (tab.Success)
                         DrawLightsTab();
+                using (var tab = ImRaii.TabItem("Dialogue"))
+                    if (tab.Success)
+                        DrawDialogueTab();
                 using (var tab = ImRaii.TabItem("Appearance"))
                     if (tab.Success)
                         DrawAppearanceTab();
